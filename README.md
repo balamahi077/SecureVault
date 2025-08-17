@@ -56,7 +56,7 @@ A comprehensive final year project that combines IoT, blockchain, and decentrali
 2. Enable SSH and camera in `raspi-config`
 3. Run the setup script:
 
-\`\`\`bash
+\`\`\` bash
 chmod +x raspberry-pi/setup.sh
 ./raspberry-pi/setup.sh
 \`\`\`
