@@ -179,6 +179,7 @@ The system provides real-time monitoring of:
 
 ## 🔧 Troubleshooting
 
+
 ### Common Issues
 
 1. **Camera not detected**: Check camera cable and enable in raspi-config
