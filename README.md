@@ -1,4 +1,4 @@
-# Face Recognition Decentralized Cloud Storage
+# Using Face Recognition Access for Metamask Integrated Decentralized Cloud Storage
 
 A comprehensive final year project that combines IoT, blockchain, and decentralized storage technologies to create a secure, biometric-authenticated file storage system.
 
